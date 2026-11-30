@@ -3,22 +3,34 @@ using UnityEngine.InputSystem;
 
 public class CameraController : MonoBehaviour
 {
+    [Header("References")]
     [SerializeField] private GameObject _player;
     [SerializeField] private Camera _cam;
     [SerializeField] private Transform _camPivot;
+
+    [Header("Camera Rotation")]
     [SerializeField] private float _mouseSensitivity = 100f;
+    private Quaternion _baseRotation;
+    private Vector2 _lookInput;
+    private float _xRotation;
 
     [Header("Head Bobbing")]
-    private float _bobTimer;
-    private float _previousPhase;
-    private Vector2 _bobWeight;
-    private Vector3 _initialPosition;
     [SerializeField] private float _bobReturnSpeed;
     [SerializeField] private Vector2 _bobAmplitude;
     [SerializeField] private Vector2 _bobFrequency;
 
-    private float _xRotation = 0f;
-    private Vector2 _lookInput;
+    private float _bobTimer;
+    private float _previousPhase;
+    private Vector2 _bobWeight;
+    private Vector3 _initialPosition;
+
+    [Header("Dizzy Effect")]
+    [SerializeField] private Vector2 _wobbleAmount;
+    [SerializeField] private float _wobbleFrequency;
+    [SerializeField] private float _wobbleTransitionSpeed;
+    private bool _isDizzy;
+    private float _wobbleWeight;
+    private float _wobbleTime;
 
     void Start()
     {
@@ -34,6 +46,7 @@ public class CameraController : MonoBehaviour
     void LateUpdate()
     {
         ApplyHeadBob();
+        ApplyDizzinessWobble();
     }
 
     public void OnLook(InputAction.CallbackContext context)
@@ -75,5 +88,31 @@ public class CameraController : MonoBehaviour
         if (isMoving && _previousPhase < 0.75f && phase >= 0.75f) _player.GetComponent<PlayerController>().PlayFootstepSound();
 
         _previousPhase = phase;
+    }
+
+    public void SetDizziness(bool value)
+    {
+        _isDizzy = value;
+    }
+
+    private void ApplyDizzinessWobble()
+    {
+        _wobbleWeight = Mathf.MoveTowards(_wobbleWeight, _isDizzy ? 1 : 0, Time.deltaTime * _wobbleTransitionSpeed);
+
+        _wobbleTime += Time.deltaTime * _wobbleFrequency;
+
+        float randomX = (Mathf.PerlinNoise(10f, _wobbleTime) - 0.5f) * 2f;
+        float randomZ = (Mathf.PerlinNoise(20f, _wobbleTime) - 0.5f) * 2f;
+
+        float x = randomX * _wobbleAmount.x * _wobbleWeight;
+        float z = randomZ * _wobbleAmount.y * _wobbleWeight;
+
+        Vector3 baseEuler = _baseRotation.eulerAngles;
+        _camPivot.localRotation = Quaternion.Euler(baseEuler.x + x, 0, baseEuler.z + z);
+    }
+
+    public void InitializeCameraRotation()
+    {
+        _baseRotation = _camPivot.localRotation;
     }
 }

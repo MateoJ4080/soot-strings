@@ -561,15 +561,14 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1d7d927f93f3f1d4a83649725fc58477, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  _letterInterval: 0.07
-  _wordInterval: 0
-  _fadeDuration: 0.5
   _interactText: {fileID: 1511235294}
   _popupSound: {fileID: 8300000, guid: f2599c74de9c7f840805e2c6ab2c1045, type: 3}
   _letterSound: {fileID: 8300000, guid: 87f30af9b41b7e2498ea52f4ac6432a0, type: 3}
-  _popupPrefab: {fileID: 151825356377410283, guid: 9efce1454b679424c9ca52af1f4612f3, type: 3}
-  _popupDuration: 3
   _dialoguePrefab: {fileID: 8164023076732036853, guid: d03d96671c4b3e549abf5a69408891d6, type: 3}
+  _dialogueDuration: 1
+  _letterInterval: 0.07
+  _wordInterval: 0
+  _fadeDuration: 0.5
   _objectivePanel: {fileID: 219854631}
   _objectiveText: {fileID: 1739138303}
 --- !u!114 &53056681
@@ -10030,6 +10029,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 832575519}
+  - {fileID: 1784989630}
   - {fileID: 1668882979}
   - {fileID: 499790888}
   m_Father: {fileID: 0}
@@ -21484,7 +21484,10 @@ PrefabInstance:
     - {fileID: 8934777400606672865, guid: ba6cca0b81208d8419afe737542a153d, type: 3}
     - {fileID: 6128042719153869395, guid: ba6cca0b81208d8419afe737542a153d, type: 3}
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: ba6cca0b81208d8419afe737542a153d, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1477793662}
   m_SourcePrefab: {fileID: 100100000, guid: ba6cca0b81208d8419afe737542a153d, type: 3}
 --- !u!1 &1423053382 stripped
 GameObject:
@@ -31315,6 +31318,27 @@ ParticleSystem:
         m_PostInfinity: 2
         m_RotationOrder: 4
     vectorLabel1_3: W
+--- !u!1 &1477793661 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: ba6cca0b81208d8419afe737542a153d, type: 3}
+  m_PrefabInstance: {fileID: 1412012934}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1477793662
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1477793661}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e6336c6b825f5b247a6e3815c81691d0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::InteractablePills
+  _interactionRange: 2
+  _isActive: 0
+  _camController: {fileID: 0}
+  _sfx: {fileID: 0}
 --- !u!1001 &1489687816
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -32800,6 +32824,55 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 0.0041486626, y: 0.0039609475, z: 0.0042362954}
   m_Center: {x: 0.0002855864, y: -0.000413999, z: 0.0021323434}
+--- !u!1 &1784989629
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1784989630}
+  - component: {fileID: 1784989631}
+  m_Layer: 0
+  m_Name: Dizzy Volume
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1784989630
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1784989629}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 923277040}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1784989631
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1784989629}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 172515602e62fb746b5d573b38a5fe58, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.RenderPipelines.Core.Runtime::UnityEngine.Rendering.Volume
+  m_IsGlobal: 1
+  priority: 0
+  blendDistance: 0
+  weight: 1
+  sharedProfile: {fileID: 0}
 --- !u!1001 &1786257551
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -33000,7 +33073,7 @@ MonoBehaviour:
   _playableDirector: {fileID: 1799967570}
   _wakeUpClip: {fileID: 7400000, guid: f8e27e39c2aa00c4286de2b483c0dde4, type: 2}
   _dialogues: {fileID: 11400000, guid: ae89942a9466cf34683d113e7cd126eb, type: 2}
-  _bathtub: {fileID: 605121117}
+  _pills: {fileID: 1477793662}
 --- !u!320 &1799967570
 PlayableDirector:
   m_ObjectHideFlags: 0
@@ -38587,6 +38660,9 @@ MonoBehaviour:
   _bobReturnSpeed: 1
   _bobAmplitude: {x: 4, y: 3}
   _bobFrequency: {x: 0.5, y: 1}
+  _wobbleAmount: {x: 6, y: 6}
+  _wobbleFrequency: 0.33
+  _wobbleTransitionSpeed: 0.28
 --- !u!114 &1892384234
 MonoBehaviour:
   m_ObjectHideFlags: 0

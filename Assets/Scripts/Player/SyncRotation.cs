@@ -11,6 +11,7 @@ public class SyncRotation : MonoBehaviour
     // Called by the animation event. Sync runs in LateUpdate, after the Animator.
     public void SyncPlayerToTransform()
     {
+        _camController.InitializeCameraRotation();
         _pendingSync = true;
     }
 
