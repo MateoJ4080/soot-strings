@@ -49,7 +49,7 @@ public class PlayerInteractor : MonoBehaviour
         //Debug.Log($"currentInteractable is{(currentInteractable == null ? "" : "n't")} null");
         if (callbackContext.performed && currentInteractable != null && currentInteractable.IsActive)
         {
-            currentInteractable.Interact(gameObject);
+            currentInteractable.Interact();
         }
     }
 

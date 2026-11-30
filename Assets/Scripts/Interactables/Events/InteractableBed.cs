@@ -5,7 +5,7 @@ public class InteractableBed : Interactable
 {
     [SerializeField] private InteractableCellphone _interactableCellphone;
 
-    public override void Interact(GameObject gameObject)
+    public override void Interact()
     {
         StartCoroutine(Execute());
     }

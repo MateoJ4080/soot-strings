@@ -4,7 +4,7 @@ public interface IInteractable
 {
     float InteractionRange { get; }
     bool IsActive { get; }
-    void Interact(GameObject gameObject);
+    void Interact();
     void Activate();
     void Deactivate();
 }

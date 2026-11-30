@@ -6,7 +6,7 @@ public class InteractablePills : Interactable
     [SerializeField] private CameraController _camController;
     [SerializeField] private AudioClip _sfx;
 
-    public override void Interact(GameObject gameObject)
+    public override void Interact()
     {
         AudioManager.Instance.PlaySFX(_sfx);
         UIManager.Instance.HideObjective();

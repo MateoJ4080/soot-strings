@@ -9,7 +9,7 @@ public class InteractableBathtub : Interactable
     [SerializeField] private DialogueSequence _dialogues;
     [SerializeField] private AudioClip _showerSound;
 
-    public override void Interact(GameObject gameObject)
+    public override void Interact()
     {
         StartCoroutine(Execute());
     }

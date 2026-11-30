@@ -11,7 +11,7 @@ public class InteractableLandline : MonoBehaviour, IInteractable
 
     [SerializeField] private AudioSource ringAudio;
 
-    public void Interact(GameObject gameObject)
+    public void Interact()
     {
         // StopRing();
     }

@@ -9,7 +9,7 @@ public class InteractableDoor : Interactable
     private bool _isOpen = false;
     private Coroutine _doorRoutine;
 
-    public override void Interact(GameObject gameObject)
+    public override void Interact()
     {
         _isOpen = !_isOpen;
 
