@@ -38662,7 +38662,7 @@ MonoBehaviour:
   _bobFrequency: {x: 0.5, y: 1}
   _wobbleAmount: {x: 6, y: 6}
   _wobbleFrequency: 0.33
-  _wobbleTransitionSpeed: 0.28
+  _wobbleTransitionSpeed: 0.05
 --- !u!114 &1892384234
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -50498,7 +50498,7 @@ Animator:
   m_GameObject: {fileID: 5408684268374224183}
   m_Enabled: 1
   m_Avatar: {fileID: 0}
-  m_Controller: {fileID: 9100000, guid: 9dcc721771bdaf541a93828f3140c1e5, type: 2}
+  m_Controller: {fileID: 22100000, guid: 1d68bf9d121ffd041b441dc8c38e316e, type: 2}
   m_CullingMode: 0
   m_UpdateMode: 0
   m_ApplyRootMotion: 0
