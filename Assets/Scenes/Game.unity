@@ -50700,7 +50700,7 @@ MonoBehaviour:
   _interactionRange: 2
   _isActive: 0
   _camController: {fileID: 1892384233}
-  _sfx: {fileID: 0}
+  _sfx: {fileID: 8300000, guid: 75d8d1b0c0216e04fa06db5b5960300d, type: 3}
 --- !u!65 &7654933084237259107
 BoxCollider:
   m_ObjectHideFlags: 0
