@@ -1629,11 +1629,11 @@ Transform:
   m_GameObject: {fileID: 330585543}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -0, y: 0, z: 0}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 1017044456}
+  m_Father: {fileID: 1271249453}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &330585547
 MonoBehaviour:
@@ -3587,7 +3587,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DebugManager
   _isDebugMode: 1
   _skipDialogues: 1
-  _skipAnimations: 1
+  _skipAnimations: 0
+  _animSkipOffset: 10
 --- !u!1 &716580185
 GameObject:
   m_ObjectHideFlags: 0
@@ -10356,7 +10357,7 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
-  - {fileID: 330585546}
+  - {fileID: 1271249453}
   m_Father: {fileID: 1892384232}
   m_LocalEulerAnglesHint: {x: 0, y: -42.539, z: 0}
 --- !u!95 &1017044457
@@ -10394,7 +10395,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SyncRotation
   _playerTf: {fileID: 1892384232}
-  _camController: {fileID: 1892384233}
+  _camDizziness: {fileID: 1892384236}
   _animator: {fileID: 1017044457}
 --- !u!1 &1056302092
 GameObject:
@@ -16135,6 +16136,38 @@ ParticleSystem:
         m_PostInfinity: 2
         m_RotationOrder: 4
     vectorLabel1_3: W
+--- !u!1 &1271249452
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1271249453}
+  m_Layer: 0
+  m_Name: DizzinessPivot
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1271249453
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1271249452}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 330585546}
+  m_Father: {fileID: 1017044456}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &1288074402
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -32964,10 +32997,11 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::IntroWakeUpMission
   _player: {fileID: 1892384225}
   _camController: {fileID: 1892384233}
+  _camDizziness: {fileID: 1892384236}
   _playableDirector: {fileID: 1799967570}
   _wakeUpClip: {fileID: 7400000, guid: f8e27e39c2aa00c4286de2b483c0dde4, type: 2}
   _dialogues: {fileID: 11400000, guid: ae89942a9466cf34683d113e7cd126eb, type: 2}
-  _pills: {fileID: 0}
+  _pills: {fileID: 7654933084237259106}
 --- !u!320 &1799967570
 PlayableDirector:
   m_ObjectHideFlags: 0
@@ -38256,6 +38290,7 @@ GameObject:
   - component: {fileID: 1892384233}
   - component: {fileID: 1892384234}
   - component: {fileID: 1892384235}
+  - component: {fileID: 1892384236}
   m_Layer: 0
   m_Name: Player
   m_TagString: Player
@@ -38554,9 +38589,6 @@ MonoBehaviour:
   _bobReturnSpeed: 1
   _bobAmplitude: {x: 4, y: 3}
   _bobFrequency: {x: 0.5, y: 1}
-  _wobbleAmount: {x: 6, y: 6}
-  _wobbleFrequency: 0.33
-  _wobbleTransitionSpeed: 0.05
 --- !u!114 &1892384234
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -38671,6 +38703,23 @@ AudioSource:
     m_PreInfinity: 2
     m_PostInfinity: 2
     m_RotationOrder: 4
+--- !u!114 &1892384236
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1892384225}
+  m_Enabled: 0
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 220354cb37e137848a5f8a286e681375, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CameraDizziness
+  _camPivot: {fileID: 1017044456}
+  _dizzinessPivot: {fileID: 1271249453}
+  _wobbleAmount: {x: 6, y: 6}
+  _wobbleFrequency: 0.33
+  _wobbleTransitionSpeed: 0.05
 --- !u!1001 &1895364847
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -50375,8 +50424,8 @@ Transform:
   m_GameObject: {fileID: 5408684268374224183}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: -0.7071068, w: 0.7071068}
-  m_LocalPosition: {x: 0.003, y: 0, z: -0.002}
-  m_LocalScale: {x: -1.2108613, y: -59.02794, z: -63.621643}
+  m_LocalPosition: {x: 0.003, y: -0.0315, z: 0.0108}
+  m_LocalScale: {x: -0.7616318, y: -59.02794, z: -64.88771}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 4547767183379749617}
@@ -50441,7 +50490,7 @@ BoxCollider:
   m_Enabled: 1
   serializedVersion: 3
   m_Size: {x: 0.07599574, y: 0.020000001, z: 0.020000001}
-  m_Center: {x: -0.032097086, y: 0.010002854, z: 0.00009875653}
+  m_Center: {x: 0, y: 0.010002854, z: 0.00009875653}
 --- !u!95 &5408684268374224188
 Animator:
   serializedVersion: 7
@@ -50700,6 +50749,7 @@ MonoBehaviour:
   _interactionRange: 2
   _isActive: 0
   _camController: {fileID: 1892384233}
+  _camDizziness: {fileID: 1892384236}
   _sfx: {fileID: 8300000, guid: 75d8d1b0c0216e04fa06db5b5960300d, type: 3}
 --- !u!65 &7654933084237259107
 BoxCollider:
