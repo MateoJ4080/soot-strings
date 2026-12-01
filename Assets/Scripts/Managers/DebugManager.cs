@@ -11,6 +11,9 @@ public class DebugManager : MonoBehaviour
     [SerializeField] private bool _skipAnimations;
     public static bool SkipAnimations => Instance != null && Instance._isDebugMode && Instance._skipAnimations;
 
+    [SerializeField] private float _animSkipOffset = 5;
+    public float AnimSkipOffset => _animSkipOffset;
+
     void Awake()
     {
         if (Instance != null && Instance != this)

@@ -23,7 +23,7 @@ public class IntroWakeUpMission : MonoBehaviour
 
         if (DebugManager.SkipAnimations)
         {
-            _playableDirector.time = _playableDirector.duration - 2;
+            _playableDirector.time = _playableDirector.duration - DebugManager.Instance.AnimSkipOffset;
             _playableDirector.Evaluate();
         }
 
