@@ -3,7 +3,7 @@ using UnityEngine;
 public class SyncRotation : MonoBehaviour
 {
     [SerializeField] private Transform _playerTf;
-    [SerializeField] private CameraController _camController;
+    [SerializeField] private CameraDizziness _camDizziness;
     [SerializeField] private Animator _animator;
 
     private bool _pendingSync;
@@ -11,7 +11,6 @@ public class SyncRotation : MonoBehaviour
     // Called by the animation event. Sync runs in LateUpdate, after the Animator.
     public void SyncPlayerToTransform()
     {
-        _camController.InitializeCameraRotation();
         _pendingSync = true;
     }
 

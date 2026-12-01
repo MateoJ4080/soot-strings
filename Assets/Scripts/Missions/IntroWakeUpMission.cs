@@ -6,6 +6,7 @@ public class IntroWakeUpMission : MonoBehaviour
 {
     [SerializeField] private GameObject _player;
     [SerializeField] private CameraController _camController;
+    [SerializeField] private CameraDizziness _camDizziness;
 
     [SerializeField] private PlayableDirector _playableDirector;
     [SerializeField] private AnimationClip _wakeUpClip;
@@ -16,7 +17,7 @@ public class IntroWakeUpMission : MonoBehaviour
 
     public IEnumerator Start()
     {
-        _camController.SetDizziness(true);
+        _camDizziness.SetDizziness(true);
 
         DayManager.Instance.SetPlayerActive(false);
         _camController.enabled = false;
