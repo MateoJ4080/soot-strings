@@ -31,7 +31,7 @@ public class UIManager : MonoBehaviour
         else Destroy(gameObject);
     }
 
-    public IEnumerator ShowDialogue(DialogueLine dialogue)
+    public IEnumerator ShowDialogue(string text)
     {
         if (DebugManager.SkipDialogues) yield break;
 
@@ -53,15 +53,20 @@ public class UIManager : MonoBehaviour
         }
 
         // Resize so it doesn't start as a thin container
-        Vector2 size = tmp.GetPreferredValues(dialogue.Text);
+        Vector2 size = tmp.GetPreferredValues(text);
         LayoutElement layout = instance.GetComponent<LayoutElement>();
         layout.preferredHeight = size.y + instance.GetComponentInParent<VerticalLayoutGroup>().padding.top * 2;
 
         yield return StartCoroutine(Fade(canvasGroup, 0f, 1f, _fadeDuration));
-        yield return StartCoroutine(WriteTextUI(dialogue.Text, tmp, _letterSound));
+        yield return StartCoroutine(WriteTextUI(text, tmp, _letterSound));
         yield return new WaitForSeconds(_dialogueDuration);
         yield return StartCoroutine(Fade(canvasGroup, 1f, 0f, _fadeDuration));
         Destroy(instance);
+    }
+
+    public IEnumerator ShowDialogue(DialogueLine dialogue)
+    {
+        yield return ShowDialogue(dialogue.Text);
     }
 
     public void ShowInteractableText()

@@ -433,6 +433,49 @@ Transform:
   m_Children: []
   m_Father: {fileID: 2110413281}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &41133223 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 2968155125574071887, guid: 05e0b477be100854d9acc288f2a0ac47, type: 3}
+  m_PrefabInstance: {fileID: 325115113}
+  m_PrefabAsset: {fileID: 0}
+--- !u!65 &41133227
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 41133223}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 1, y: 1, z: 3.45}
+  m_Center: {x: 1, y: 0, z: 0}
+--- !u!114 &41133228
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 41133223}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fc42d2ca4b27afa49aaa71f5c7447cf3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::InteractableWater
+  _interactionRange: 1
+  _isActive: 0
+  _camController: {fileID: 1892384233}
+  _camDizziness: {fileID: 1892384236}
+  _sfx: {fileID: 0}
 --- !u!1001 &42057221
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -1481,6 +1524,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: water_bottle_low_poly
       objectReference: {fileID: 0}
+    - target: {fileID: -6689036041284674117, guid: 05e0b477be100854d9acc288f2a0ac47, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
     - target: {fileID: 2774220344278030320, guid: 05e0b477be100854d9acc288f2a0ac47, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.078112245
@@ -1540,7 +1587,13 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 2968155125574071887, guid: 05e0b477be100854d9acc288f2a0ac47, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 41133228}
+    - targetCorrespondingSourceObject: {fileID: 2968155125574071887, guid: 05e0b477be100854d9acc288f2a0ac47, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 41133227}
   m_SourcePrefab: {fileID: -5645937942226959685, guid: 05e0b477be100854d9acc288f2a0ac47, type: 3}
 --- !u!1 &330585543
 GameObject:
@@ -3586,9 +3639,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DebugManager
   _isDebugMode: 1
-  _skipDialogues: 1
-  _skipAnimations: 0
-  _animSkipOffset: 10
+  _skipDialogues: 0
+  _skipAnimations: 1
+  _animSkipOffset: 0
 --- !u!1 &716580185
 GameObject:
   m_ObjectHideFlags: 0
@@ -38586,7 +38639,7 @@ MonoBehaviour:
   _cam: {fileID: 330585545}
   _camPivot: {fileID: 1017044456}
   _mouseSensitivity: 5
-  _bobReturnSpeed: 1
+  _bobReturnSpeed: 1.2
   _bobAmplitude: {x: 4, y: 3}
   _bobFrequency: {x: 0.5, y: 1}
 --- !u!114 &1892384234
@@ -50749,8 +50802,8 @@ MonoBehaviour:
   _interactionRange: 2
   _isActive: 0
   _camController: {fileID: 1892384233}
-  _camDizziness: {fileID: 1892384236}
   _sfx: {fileID: 8300000, guid: 75d8d1b0c0216e04fa06db5b5960300d, type: 3}
+  _water: {fileID: 0}
 --- !u!65 &7654933084237259107
 BoxCollider:
   m_ObjectHideFlags: 0
