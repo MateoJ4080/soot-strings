@@ -3513,7 +3513,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DebugManager
   _isDebugMode: 1
-  _skipDialogues: 0
+  _skipDialogues: 1
   _skipAnimations: 1
   _animSkipOffset: 0
 --- !u!1 &716580185
@@ -3995,7 +3995,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4964360204487225432, guid: 958dd25ba10bc9d4dbfb03a82f7d0e01, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 1.915
+      value: 1.9208003
       objectReference: {fileID: 0}
     - target: {fileID: 4964360204487225432, guid: 958dd25ba10bc9d4dbfb03a82f7d0e01, type: 3}
       propertyPath: m_LocalPosition.y
@@ -4003,7 +4003,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4964360204487225432, guid: 958dd25ba10bc9d4dbfb03a82f7d0e01, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -11.697
+      value: -11.775298
       objectReference: {fileID: 0}
     - target: {fileID: 4964360204487225432, guid: 958dd25ba10bc9d4dbfb03a82f7d0e01, type: 3}
       propertyPath: m_LocalRotation.w
@@ -38776,9 +38776,10 @@ MonoBehaviour:
   _wobbleFrequency: 0.33
   _wobbleTransitionSpeed: 0.05
   _dizzyVolume: {fileID: 1784989631}
-  _volumeFrequency: 0.24
   _volumeWeightMin: 0.5
   _volumeWeightMax: 0.95
+  _volumeFrequency: 0.24
+  _volumeTransitionSpeed: 0.33
 --- !u!1001 &1895364847
 PrefabInstance:
   m_ObjectHideFlags: 0

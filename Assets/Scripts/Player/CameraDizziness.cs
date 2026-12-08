@@ -17,9 +17,10 @@ public class CameraDizziness : MonoBehaviour
 
     // Global Volume
     [SerializeField] private Volume _dizzyVolume;
-    [SerializeField] private float _volumeFrequency;
     [SerializeField] private float _volumeWeightMin;
     [SerializeField] private float _volumeWeightMax;
+    [SerializeField] private float _volumeFrequency;
+    [SerializeField] private float _volumeTransitionSpeed;
 
     void LateUpdate()
     {
@@ -46,8 +47,9 @@ public class CameraDizziness : MonoBehaviour
     {
         float t = Mathf.PingPong(Time.time * _volumeFrequency, 1f);
         t = Mathf.SmoothStep(0f, 1f, t);
+        var target = _isDizzy ? Mathf.Lerp(_volumeWeightMin, _volumeWeightMax, t) : 0;
 
-        _dizzyVolume.weight = Mathf.Lerp(_volumeWeightMin, _volumeWeightMax, t);
+        _dizzyVolume.weight = Mathf.MoveTowards(_dizzyVolume.weight, target, Time.deltaTime * _volumeTransitionSpeed);
     }
 
     public void SetDizziness(bool value)
