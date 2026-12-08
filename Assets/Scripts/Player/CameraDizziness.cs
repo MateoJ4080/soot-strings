@@ -1,21 +1,30 @@
 using UnityEngine;
+using UnityEngine.Rendering;
 
 public class CameraDizziness : MonoBehaviour
 {
     [SerializeField] private Transform _camPivot;
     [SerializeField] private Transform _dizzinessPivot;
+    private bool _isDizzy;
 
+    // Wobble
     [SerializeField] private Vector2 _wobbleAmount;
     [SerializeField] private float _wobbleFrequency;
     [SerializeField] private float _wobbleTransitionSpeed;
-    private bool _isDizzy;
     private float _wobbleWeight;
     private float _wobbleTime;
     private Quaternion _baseRotation;
 
+    // Global Volume
+    [SerializeField] private Volume _dizzyVolume;
+    [SerializeField] private float _volumeFrequency;
+    [SerializeField] private float _volumeWeightMin;
+    [SerializeField] private float _volumeWeightMax;
+
     void LateUpdate()
     {
         ApplyDizzinessWobble();
+        ApplyDizzyVolume();
     }
 
     private void ApplyDizzinessWobble()
@@ -31,6 +40,14 @@ public class CameraDizziness : MonoBehaviour
         float z = randomZ * _wobbleAmount.y * _wobbleWeight;
 
         _dizzinessPivot.localRotation = Quaternion.Euler(x, 0f, z);
+    }
+
+    private void ApplyDizzyVolume()
+    {
+        float t = Mathf.PingPong(Time.time * _volumeFrequency, 1f);
+        t = Mathf.SmoothStep(0f, 1f, t);
+
+        _dizzyVolume.weight = Mathf.Lerp(_volumeWeightMin, _volumeWeightMax, t);
     }
 
     public void SetDizziness(bool value)

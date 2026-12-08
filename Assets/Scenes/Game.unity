@@ -32851,10 +32851,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Unity.RenderPipelines.Core.Runtime::UnityEngine.Rendering.Volume
   m_IsGlobal: 1
-  priority: 0
+  priority: 6
   blendDistance: 0
   weight: 1
-  sharedProfile: {fileID: 0}
+  sharedProfile: {fileID: 11400000, guid: 7d37a7eba83018c4d9775544d699c105, type: 2}
 --- !u!1001 &1786257551
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -38765,7 +38765,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1892384225}
-  m_Enabled: 0
+  m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 220354cb37e137848a5f8a286e681375, type: 3}
   m_Name: 
@@ -38775,6 +38775,10 @@ MonoBehaviour:
   _wobbleAmount: {x: 6, y: 6}
   _wobbleFrequency: 0.33
   _wobbleTransitionSpeed: 0.05
+  _dizzyVolume: {fileID: 1784989631}
+  _volumeFrequency: 0.24
+  _volumeWeightMin: 0.5
+  _volumeWeightMax: 0.95
 --- !u!1001 &1895364847
 PrefabInstance:
   m_ObjectHideFlags: 0
