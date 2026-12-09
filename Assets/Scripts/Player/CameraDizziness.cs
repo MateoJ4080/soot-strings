@@ -13,7 +13,6 @@ public class CameraDizziness : MonoBehaviour
     [SerializeField] private float _wobbleTransitionSpeed;
     private float _wobbleWeight;
     private float _wobbleTime;
-    private Quaternion _baseRotation;
 
     // Global Volume
     [SerializeField] private Volume _dizzyVolume;
@@ -21,6 +20,11 @@ public class CameraDizziness : MonoBehaviour
     [SerializeField] private float _volumeWeightMax;
     [SerializeField] private float _volumeFrequency;
     [SerializeField] private float _volumeTransitionSpeed;
+
+    void Start()
+    {
+        _dizzyVolume.enabled = true;
+    }
 
     void LateUpdate()
     {
