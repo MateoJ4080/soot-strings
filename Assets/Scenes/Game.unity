@@ -5022,7 +5022,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0.0000020862658, y: 0.70710784, z: 0.70710576, w: 0.000002086272}
   m_LocalPosition: {x: -0.59000003, y: -0.416, z: -0.035000026}
-  m_LocalScale: {x: 1.8463109, y: 1.8463109, z: 1.8463109}
+  m_LocalScale: {x: 1.8463109, y: 1.8463109, z: 0.5454187}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 512161819}
@@ -5116,7 +5116,7 @@ ParticleSystem:
   m_GameObject: {fileID: 797165920}
   serializedVersion: 8
   lengthInSec: 5
-  simulationSpeed: 1
+  simulationSpeed: 1.2
   stopAction: 0
   cullingMode: 0
   ringBufferMode: 0
@@ -5190,7 +5190,7 @@ ParticleSystem:
     startLifetime:
       serializedVersion: 2
       minMaxState: 0
-      scalar: 1.28
+      scalar: 3.64
       minScalar: 5
       maxCurve:
         serializedVersion: 2
@@ -5243,7 +5243,7 @@ ParticleSystem:
     startSpeed:
       serializedVersion: 2
       minMaxState: 0
-      scalar: 1
+      scalar: -1.82
       minScalar: 5
       maxCurve:
         serializedVersion: 2
@@ -12482,7 +12482,7 @@ ParticleSystem:
   m_GameObject: {fileID: 1263927567}
   serializedVersion: 8
   lengthInSec: 5
-  simulationSpeed: 1
+  simulationSpeed: 1.2
   stopAction: 0
   cullingMode: 0
   ringBufferMode: 0
@@ -12609,7 +12609,7 @@ ParticleSystem:
     startSpeed:
       serializedVersion: 2
       minMaxState: 0
-      scalar: 1.25
+      scalar: -1.82
       minScalar: 5
       maxCurve:
         serializedVersion: 2
@@ -17832,7 +17832,7 @@ ParticleSystem:
   m_GameObject: {fileID: 1380090879}
   serializedVersion: 8
   lengthInSec: 5
-  simulationSpeed: 1
+  simulationSpeed: 1.2
   stopAction: 0
   cullingMode: 0
   ringBufferMode: 0
@@ -17959,7 +17959,7 @@ ParticleSystem:
     startSpeed:
       serializedVersion: 2
       minMaxState: 0
-      scalar: 1.25
+      scalar: -1.82
       minScalar: 5
       maxCurve:
         serializedVersion: 2
@@ -22851,7 +22851,7 @@ ParticleSystem:
   m_GameObject: {fileID: 1462711095}
   serializedVersion: 8
   lengthInSec: 5
-  simulationSpeed: 1
+  simulationSpeed: 1.2
   stopAction: 0
   cullingMode: 0
   ringBufferMode: 0
@@ -22978,7 +22978,7 @@ ParticleSystem:
     startSpeed:
       serializedVersion: 2
       minMaxState: 0
-      scalar: 1.25
+      scalar: -1.82
       minScalar: 5
       maxCurve:
         serializedVersion: 2
@@ -27825,7 +27825,7 @@ ParticleSystem:
   m_GameObject: {fileID: 1477009548}
   serializedVersion: 8
   lengthInSec: 5
-  simulationSpeed: 1
+  simulationSpeed: 1.2
   stopAction: 0
   cullingMode: 0
   ringBufferMode: 0
@@ -27952,7 +27952,7 @@ ParticleSystem:
     startSpeed:
       serializedVersion: 2
       minMaxState: 0
-      scalar: 1.25
+      scalar: -1.82
       minScalar: 5
       maxCurve:
         serializedVersion: 2
@@ -35101,7 +35101,7 @@ ParticleSystem:
   m_GameObject: {fileID: 1854078402}
   serializedVersion: 8
   lengthInSec: 5
-  simulationSpeed: 1
+  simulationSpeed: 1.2
   stopAction: 0
   cullingMode: 0
   ringBufferMode: 0
@@ -35228,7 +35228,7 @@ ParticleSystem:
     startSpeed:
       serializedVersion: 2
       minMaxState: 0
-      scalar: 1.25
+      scalar: -1.82
       minScalar: 5
       maxCurve:
         serializedVersion: 2
@@ -47535,7 +47535,7 @@ ParticleSystem:
   m_GameObject: {fileID: 2122492641}
   serializedVersion: 8
   lengthInSec: 5
-  simulationSpeed: 1
+  simulationSpeed: 1.2
   stopAction: 0
   cullingMode: 0
   ringBufferMode: 0
@@ -47662,7 +47662,7 @@ ParticleSystem:
     startSpeed:
       serializedVersion: 2
       minMaxState: 0
-      scalar: 1.25
+      scalar: -1.82
       minScalar: 5
       maxCurve:
         serializedVersion: 2
