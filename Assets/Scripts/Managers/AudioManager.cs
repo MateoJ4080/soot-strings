@@ -38,4 +38,21 @@ public class AudioManager : MonoBehaviour
         sfxSource.PlayOneShot(clip, volume * 0.1f);
         yield break;
     }
+
+    public IEnumerator FadeOut(AudioSource audioSource, float duration)
+    {
+        float startVolume = audioSource.volume;
+        float elapsed = 0;
+
+        while (elapsed < duration)
+        {
+            elapsed += Time.deltaTime;
+
+            audioSource.volume = Mathf.Lerp(startVolume, 0, elapsed / duration);
+            yield return null;
+        }
+
+        audioSource.volume = 0;
+        audioSource.Stop();
+    }
 }
