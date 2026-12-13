@@ -6,6 +6,8 @@ public class InteractableWater : Interactable
     [SerializeField] private CameraController _camController;
     [SerializeField] private CameraDizziness _camDizziness;
     [SerializeField] private AudioClip _sfx;
+    [SerializeField] private GameObject _hallwayFire;
+    [SerializeField] private GameObject _doorsParent;
 
     public override void Interact()
     {
@@ -23,6 +25,12 @@ public class InteractableWater : Interactable
         _camDizziness.SetDizziness(false);
 
         yield return StartCoroutine(UIManager.Instance.ShowDialogue("Ughhh... that's much better. Thank god."));
+
+        yield return new WaitForSeconds(2);
+
+        _hallwayFire.SetActive(true);
+
+        foreach (var door in _doorsParent.GetComponentsInChildren<InteractableDoor>()) door.Deactivate();
 
         Destroy(gameObject);
     }

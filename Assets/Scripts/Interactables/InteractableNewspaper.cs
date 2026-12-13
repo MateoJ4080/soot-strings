@@ -1,13 +1,12 @@
 using UnityEngine;
-using TMPro;
 using UnityEngine.InputSystem;
-using UnityEditor;
 
 public class InteractableNewspaper : Interactable
 {
     [SerializeField] private GameObject _newspaperPanel;
     [SerializeField] private AudioClip _sfx;
     [SerializeField] private GameObject _hallwayFire;
+    [SerializeField] private GameObject _doorsParent;
     private ParticleSystem[] _particleSystems;
 
     private bool _isOpen;
@@ -35,6 +34,8 @@ public class InteractableNewspaper : Interactable
         {
             _newspaperPanel.SetActive(false);
             _isOpen = false;
+
+            foreach (var door in _doorsParent.GetComponentsInChildren<InteractableDoor>()) door.Activate();
 
             Destroy(gameObject);
         }

@@ -4565,6 +4565,11 @@ Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: a6f0dc71a14077d42aa68b33ed35dc89, type: 3}
   m_PrefabInstance: {fileID: 407764410}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &736819884 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 875330301433346464, guid: a6f0dc71a14077d42aa68b33ed35dc89, type: 3}
+  m_PrefabInstance: {fileID: 407764410}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &746981555
 GameObject:
   m_ObjectHideFlags: 0
@@ -5243,7 +5248,7 @@ ParticleSystem:
     startSpeed:
       serializedVersion: 2
       minMaxState: 0
-      scalar: -1.82
+      scalar: 1
       minScalar: 5
       maxCurve:
         serializedVersion: 2
@@ -10274,6 +10279,7 @@ MonoBehaviour:
   _newspaperPanel: {fileID: 139633890}
   _sfx: {fileID: 0}
   _hallwayFire: {fileID: 512161818}
+  _doorsParent: {fileID: 736819884}
 --- !u!65 &847911886
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -12609,7 +12615,7 @@ ParticleSystem:
     startSpeed:
       serializedVersion: 2
       minMaxState: 0
-      scalar: -1.82
+      scalar: 1
       minScalar: 5
       maxCurve:
         serializedVersion: 2
@@ -17959,7 +17965,7 @@ ParticleSystem:
     startSpeed:
       serializedVersion: 2
       minMaxState: 0
-      scalar: -1.82
+      scalar: 1
       minScalar: 5
       maxCurve:
         serializedVersion: 2
@@ -22978,7 +22984,7 @@ ParticleSystem:
     startSpeed:
       serializedVersion: 2
       minMaxState: 0
-      scalar: -1.82
+      scalar: 1
       minScalar: 5
       maxCurve:
         serializedVersion: 2
@@ -27952,7 +27958,7 @@ ParticleSystem:
     startSpeed:
       serializedVersion: 2
       minMaxState: 0
-      scalar: -1.82
+      scalar: 1
       minScalar: 5
       maxCurve:
         serializedVersion: 2
@@ -33509,37 +33515,6 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1638306288}
   m_CullTransparentMesh: 1
---- !u!1 &1642174778
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 1642174779}
-  m_Layer: 0
-  m_Name: GameObject
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &1642174779
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1642174778}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -2.4, y: 0.8, z: -5}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 2110413281}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &1644243390
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -33899,6 +33874,7 @@ MonoBehaviour:
   _camDizziness: {fileID: 1892384236}
   _sfx: {fileID: 0}
   _hallwayFire: {fileID: 512161818}
+  _doorsParent: {fileID: 736819884}
 --- !u!65 &1692405331
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -35228,7 +35204,7 @@ ParticleSystem:
     startSpeed:
       serializedVersion: 2
       minMaxState: 0
-      scalar: -1.82
+      scalar: 1
       minScalar: 5
       maxCurve:
         serializedVersion: 2
@@ -47410,7 +47386,6 @@ Transform:
   - {fileID: 865973001}
   - {fileID: 736195791}
   - {fileID: 1103187498}
-  - {fileID: 1642174779}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &2122492641
@@ -47662,7 +47637,7 @@ ParticleSystem:
     startSpeed:
       serializedVersion: 2
       minMaxState: 0
-      scalar: -1.82
+      scalar: 1
       minScalar: 5
       maxCurve:
         serializedVersion: 2
