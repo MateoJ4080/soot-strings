@@ -15,16 +15,6 @@ public class LandlineMission : MonoBehaviour
 
     private bool fainted = false;
 
-    void OnEnable()
-    {
-        GameEvents.OnBrokenCellphoneTaken += OnBrokenCellphoneTaken;
-    }
-
-    void OnDisable()
-    {
-        GameEvents.OnBrokenCellphoneTaken -= OnBrokenCellphoneTaken;
-    }
-
     void OnBrokenCellphoneTaken()
     {
         startDistance = Vector3.Distance(

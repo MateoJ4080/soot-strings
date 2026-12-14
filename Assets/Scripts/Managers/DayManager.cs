@@ -37,16 +37,10 @@ public class DayManager : MonoBehaviour
         {
             var monos = FindObjectsByType<MonoBehaviour>(FindObjectsSortMode.None);
             var interactables = monos.OfType<IInteractable>();
-            var dayEvents = monos.OfType<DayEvent>();
 
             foreach (IInteractable interactable in interactables)
             {
                 interactable.Activate();
-            }
-
-            foreach (DayEvent dayEvent in dayEvents)
-            {
-                StartCoroutine(dayEvent.Execute());
             }
         }
     }
