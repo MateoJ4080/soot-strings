@@ -13,6 +13,8 @@ public class InteractableNewspaper : Interactable
 
     public override void Interact()
     {
+        AudioManager.Instance.PlaySFX(_sfx);
+
         _newspaperPanel.SetActive(true);
         _isOpen = true;
 

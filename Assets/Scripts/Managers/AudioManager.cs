@@ -22,7 +22,7 @@ public class AudioManager : MonoBehaviour
 
     public void PlaySFX(AudioClip clip)
     {
-        sfxSource.PlayOneShot(clip);
+        sfxSource.PlayOneShot(clip, 2f);
     }
 
     public IEnumerator PlayMusicCoroutine(AudioClip clip, float volume = 1f)
