@@ -28,15 +28,15 @@ public class AudioManager : MonoBehaviour
     public IEnumerator PlayMusicCoroutine(AudioClip clip, float volume = 1f)
     {
         musicSource.clip = clip;
-        musicSource.volume = volume * 0.1f;
+        musicSource.volume = volume;
         musicSource.Play();
-        yield break;
+        yield return new WaitForSeconds(clip.length);
     }
 
     public IEnumerator PlaySFXCoroutine(AudioClip clip, float volume = 1f)
     {
-        sfxSource.PlayOneShot(clip, volume * 0.1f);
-        yield break;
+        sfxSource.PlayOneShot(clip, volume);
+        yield return new WaitForSeconds(clip.length);
     }
 
     public IEnumerator FadeOut(AudioSource audioSource, float duration)
