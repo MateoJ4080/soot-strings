@@ -19,7 +19,7 @@ public class InteractableWater : Interactable
         GetComponent<Renderer>().enabled = false;
         GetComponent<Collider>().enabled = false;
 
-        AudioManager.Instance.PlaySFX(_sfx);
+        yield return AudioManager.Instance.PlaySFXCoroutine(_sfx);
 
         UIManager.Instance.HideObjective();
         _camDizziness.SetDizziness(false);
