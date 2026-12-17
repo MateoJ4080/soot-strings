@@ -34242,7 +34242,7 @@ MonoBehaviour:
   _isActive: 0
   _camController: {fileID: 1892384233}
   _camDizziness: {fileID: 1892384236}
-  _sfx: {fileID: 8300000, guid: 2813bf92dc27b5c429f1f7c2c03ddb6c, type: 3}
+  _sfx: {fileID: 8300000, guid: 941534ae35938cd488ce59bd20f76acf, type: 3}
   _hallwayFire: {fileID: 512161818}
   _doorsParent: {fileID: 736819884}
 --- !u!65 &1692405331
