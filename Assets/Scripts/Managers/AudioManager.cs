@@ -57,7 +57,6 @@ public class AudioManager : MonoBehaviour
         }
 
         audioSource.volume = targetVolume;
-        audioSource.Stop();
     }
 
     public IEnumerator FadeOut(AudioSource source, float duration)

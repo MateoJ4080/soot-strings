@@ -8,7 +8,6 @@ public class InteractableNewspaper : Interactable
     [SerializeField] private GameObject _hallwayFire;
     [SerializeField] private GameObject _doorsParent;
     private ParticleSystem[] _particleSystems;
-
     private bool _isOpen;
 
     public override void Interact()

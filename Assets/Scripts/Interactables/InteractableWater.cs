@@ -29,7 +29,8 @@ public class InteractableWater : Interactable
         yield return new WaitForSeconds(2);
 
         _hallwayFire.SetActive(true);
-
+        var _hallwaySource = _hallwayFire.GetComponentInChildren<AudioSource>();
+        yield return StartCoroutine(AudioManager.Instance.FadeIn(_hallwaySource, 3f));
         foreach (var door in _doorsParent.GetComponentsInChildren<InteractableDoor>()) door.Deactivate();
 
         Destroy(gameObject);

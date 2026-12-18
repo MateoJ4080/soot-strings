@@ -3833,6 +3833,7 @@ Transform:
   - {fileID: 1263927568}
   - {fileID: 2084189106}
   - {fileID: 1948342791}
+  - {fileID: 847911889}
   m_Father: {fileID: 1320251077}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &583623575
@@ -6769,7 +6770,7 @@ ParticleSystem:
     flipU: 0
     flipV: 0
   VelocityModule:
-    enabled: 0
+    enabled: 1
     x:
       serializedVersion: 2
       minMaxState: 0
@@ -7353,7 +7354,7 @@ ParticleSystem:
         m_PreInfinity: 2
         m_PostInfinity: 2
         m_RotationOrder: 4
-    inWorldSpace: 0
+    inWorldSpace: 1
   InheritVelocityModule:
     enabled: 0
     m_Mode: 0
@@ -10500,6 +10501,11 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 0.5739737, y: 0.0668182, z: 0.84627765}
   m_Center: {x: 0, y: 0, z: 0}
+--- !u!4 &847911889 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 6456777011517319643, guid: 422658efd65ba0b469d28678d2c20b21, type: 3}
+  m_PrefabInstance: {fileID: 1933162991}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &865973000
 GameObject:
   m_ObjectHideFlags: 0
@@ -14177,7 +14183,7 @@ ParticleSystem:
     flipU: 0
     flipV: 0
   VelocityModule:
-    enabled: 0
+    enabled: 1
     x:
       serializedVersion: 2
       minMaxState: 0
@@ -14761,7 +14767,7 @@ ParticleSystem:
         m_PreInfinity: 2
         m_PostInfinity: 2
         m_RotationOrder: 4
-    inWorldSpace: 0
+    inWorldSpace: 1
   InheritVelocityModule:
     enabled: 0
     m_Mode: 0
@@ -19657,7 +19663,7 @@ ParticleSystem:
     flipU: 0
     flipV: 0
   VelocityModule:
-    enabled: 0
+    enabled: 1
     x:
       serializedVersion: 2
       minMaxState: 0
@@ -20241,7 +20247,7 @@ ParticleSystem:
         m_PreInfinity: 2
         m_PostInfinity: 2
         m_RotationOrder: 4
-    inWorldSpace: 0
+    inWorldSpace: 1
   InheritVelocityModule:
     enabled: 0
     m_Mode: 0
@@ -24676,7 +24682,7 @@ ParticleSystem:
     flipU: 0
     flipV: 0
   VelocityModule:
-    enabled: 0
+    enabled: 1
     x:
       serializedVersion: 2
       minMaxState: 0
@@ -25260,7 +25266,7 @@ ParticleSystem:
         m_PreInfinity: 2
         m_PostInfinity: 2
         m_RotationOrder: 4
-    inWorldSpace: 0
+    inWorldSpace: 1
   InheritVelocityModule:
     enabled: 0
     m_Mode: 0
@@ -29650,7 +29656,7 @@ ParticleSystem:
     flipU: 0
     flipV: 0
   VelocityModule:
-    enabled: 0
+    enabled: 1
     x:
       serializedVersion: 2
       minMaxState: 0
@@ -30234,7 +30240,7 @@ ParticleSystem:
         m_PreInfinity: 2
         m_PostInfinity: 2
         m_RotationOrder: 4
-    inWorldSpace: 0
+    inWorldSpace: 1
   InheritVelocityModule:
     enabled: 0
     m_Mode: 0
@@ -36896,7 +36902,7 @@ ParticleSystem:
     flipU: 0
     flipV: 0
   VelocityModule:
-    enabled: 0
+    enabled: 1
     x:
       serializedVersion: 2
       minMaxState: 0
@@ -37480,7 +37486,7 @@ ParticleSystem:
         m_PreInfinity: 2
         m_PostInfinity: 2
         m_RotationOrder: 4
-    inWorldSpace: 0
+    inWorldSpace: 1
   InheritVelocityModule:
     enabled: 0
     m_Mode: 0
@@ -41520,7 +41526,7 @@ PrefabInstance:
   serializedVersion: 2
   m_Modification:
     serializedVersion: 3
-    m_TransformParent: {fileID: 0}
+    m_TransformParent: {fileID: 512161819}
     m_Modifications:
     - target: {fileID: -872086447139427679, guid: 422658efd65ba0b469d28678d2c20b21, type: 3}
       propertyPath: m_Name
@@ -41532,11 +41538,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6456777011517319643, guid: 422658efd65ba0b469d28678d2c20b21, type: 3}
       propertyPath: m_LocalScale.x
-      value: 0.71424526
+      value: 0.7142452
       objectReference: {fileID: 0}
     - target: {fileID: 6456777011517319643, guid: 422658efd65ba0b469d28678d2c20b21, type: 3}
       propertyPath: m_LocalScale.y
-      value: 0.71424526
+      value: 0.7142452
       objectReference: {fileID: 0}
     - target: {fileID: 6456777011517319643, guid: 422658efd65ba0b469d28678d2c20b21, type: 3}
       propertyPath: m_LocalScale.z
@@ -41544,15 +41550,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6456777011517319643, guid: 422658efd65ba0b469d28678d2c20b21, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -2.3590684
+      value: -0.6899284
       objectReference: {fileID: 0}
     - target: {fileID: 6456777011517319643, guid: 422658efd65ba0b469d28678d2c20b21, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -0.0009928942
+      value: -0.7260029
       objectReference: {fileID: 0}
     - target: {fileID: 6456777011517319643, guid: 422658efd65ba0b469d28678d2c20b21, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -4.342
+      value: -3.60396
       objectReference: {fileID: 0}
     - target: {fileID: 6456777011517319643, guid: 422658efd65ba0b469d28678d2c20b21, type: 3}
       propertyPath: m_LocalRotation.w
@@ -41728,7 +41734,7 @@ AudioSource:
   m_audioClip: {fileID: 0}
   m_Resource: {fileID: 8300000, guid: 64d54c57e07aaee4ab4d950204742132, type: 3}
   m_PlayOnAwake: 1
-  m_Volume: 0.074
+  m_Volume: 0.079
   m_Pitch: 1
   Loop: 1
   Mute: 0
@@ -43973,7 +43979,7 @@ ParticleSystem:
     flipU: 0
     flipV: 0
   VelocityModule:
-    enabled: 0
+    enabled: 1
     x:
       serializedVersion: 2
       minMaxState: 0
@@ -44557,7 +44563,7 @@ ParticleSystem:
         m_PreInfinity: 2
         m_PostInfinity: 2
         m_RotationOrder: 4
-    inWorldSpace: 0
+    inWorldSpace: 1
   InheritVelocityModule:
     enabled: 0
     m_Mode: 0
@@ -49078,7 +49084,7 @@ ParticleSystem:
     flipU: 0
     flipV: 0
   VelocityModule:
-    enabled: 0
+    enabled: 1
     x:
       serializedVersion: 2
       minMaxState: 0
@@ -49662,7 +49668,7 @@ ParticleSystem:
         m_PreInfinity: 2
         m_PostInfinity: 2
         m_RotationOrder: 4
-    inWorldSpace: 0
+    inWorldSpace: 1
   InheritVelocityModule:
     enabled: 0
     m_Mode: 0
@@ -53137,4 +53143,3 @@ SceneRoots:
   - {fileID: 1320251077}
   - {fileID: 2032282771}
   - {fileID: 749473463}
-  - {fileID: 1933162991}

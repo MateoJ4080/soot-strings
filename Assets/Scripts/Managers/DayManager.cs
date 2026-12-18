@@ -68,7 +68,6 @@ public class DayManager : MonoBehaviour
     // Enable/disable player controls and interactor
     public void SetPlayerActive(bool active)
     {
-        Debug.Log($"SetPlayerActive set to {active}");
         playerController.enabled = active;
         playerController.GravityEnabled = active;
         playerInteractor.enabled = active;
