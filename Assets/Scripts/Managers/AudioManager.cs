@@ -39,7 +39,11 @@ public class AudioManager : MonoBehaviour
         yield return new WaitForSeconds(clip.length);
     }
 
-    public IEnumerator FadeOut(AudioSource audioSource, float duration)
+    public IEnumerator FadeIn(AudioSource source, float duration)
+    {
+        yield return StartCoroutine(FadeIn(source, source.volume, duration));
+    }
+
     public IEnumerator FadeIn(AudioSource audioSource, float targetVolume, float duration)
     {
         float elapsed = 0;
@@ -56,6 +60,12 @@ public class AudioManager : MonoBehaviour
         audioSource.Stop();
     }
 
+    public IEnumerator FadeOut(AudioSource source, float duration)
+    {
+        yield return StartCoroutine(FadeOut(source, source.volume, duration));
+    }
+
+    public IEnumerator FadeOut(AudioSource audioSource, float targetVolume, float duration)
     {
         float startVolume = audioSource.volume;
         float elapsed = 0;
@@ -64,7 +74,7 @@ public class AudioManager : MonoBehaviour
         {
             elapsed += Time.deltaTime;
 
-            audioSource.volume = Mathf.Lerp(startVolume, 0, elapsed / duration);
+            audioSource.volume = Mathf.Lerp(startVolume, targetVolume, elapsed / duration);
             yield return null;
         }
 
