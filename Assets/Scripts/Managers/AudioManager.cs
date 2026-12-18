@@ -40,6 +40,22 @@ public class AudioManager : MonoBehaviour
     }
 
     public IEnumerator FadeOut(AudioSource audioSource, float duration)
+    public IEnumerator FadeIn(AudioSource audioSource, float targetVolume, float duration)
+    {
+        float elapsed = 0;
+
+        while (elapsed < duration)
+        {
+            elapsed += Time.deltaTime;
+
+            audioSource.volume = Mathf.Lerp(0, targetVolume, elapsed / duration);
+            yield return null;
+        }
+
+        audioSource.volume = 0;
+        audioSource.Stop();
+    }
+
     {
         float startVolume = audioSource.volume;
         float elapsed = 0;
