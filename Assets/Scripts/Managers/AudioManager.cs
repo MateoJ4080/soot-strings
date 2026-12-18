@@ -56,7 +56,7 @@ public class AudioManager : MonoBehaviour
             yield return null;
         }
 
-        audioSource.volume = 0;
+        audioSource.volume = targetVolume;
         audioSource.Stop();
     }
 
