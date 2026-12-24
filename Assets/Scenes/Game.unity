@@ -10640,10 +10640,22 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 400597048}
     m_Modifications:
+    - target: {fileID: -8930332493398099771, guid: 5a0e194df3278aa4bb9e90437cf9a113, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 8a8202724abb04143bf34140526b04f5, type: 2}
+    - target: {fileID: -6861286502002218886, guid: 5a0e194df3278aa4bb9e90437cf9a113, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 316d7669eaf2381478c16dce5b7999c8, type: 2}
     - target: {fileID: -6689036041284674117, guid: 5a0e194df3278aa4bb9e90437cf9a113, type: 3}
       propertyPath: m_Name
       value: bookshelf
       objectReference: {fileID: 0}
+    - target: {fileID: -6422650295418064906, guid: 5a0e194df3278aa4bb9e90437cf9a113, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 3312d7f665fbc674ab49060503008d15, type: 2}
     - target: {fileID: 2774220344278030320, guid: 5a0e194df3278aa4bb9e90437cf9a113, type: 3}
       propertyPath: m_LocalScale.x
       value: 3.2557466
@@ -10696,6 +10708,38 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 90
       objectReference: {fileID: 0}
+    - target: {fileID: 3476769202289688404, guid: 5a0e194df3278aa4bb9e90437cf9a113, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 2c5600f12c3541141b1e652a3923666a, type: 2}
+    - target: {fileID: 5149393457154435428, guid: 5a0e194df3278aa4bb9e90437cf9a113, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 72f68bc84444f8a4e86bb09948ccedc6, type: 2}
+    - target: {fileID: 5763144439395991897, guid: 5a0e194df3278aa4bb9e90437cf9a113, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 96936016889709b44882f2bfd66a8dcf, type: 2}
+    - target: {fileID: 6590275351193270184, guid: 5a0e194df3278aa4bb9e90437cf9a113, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 047ecb7bd2ffdf84185ef281cdccf327, type: 2}
+    - target: {fileID: 6689635099001852232, guid: 5a0e194df3278aa4bb9e90437cf9a113, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 3462be383818c1044830fd97acfc86ac, type: 2}
+    - target: {fileID: 7420885057155580700, guid: 5a0e194df3278aa4bb9e90437cf9a113, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 14d19bdda64dadb4695929d0fdfc9600, type: 2}
+    - target: {fileID: 8873196348416517976, guid: 5a0e194df3278aa4bb9e90437cf9a113, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 69777a63b3474294f946faba4012173a, type: 2}
+    - target: {fileID: 9130947854754000706, guid: 5a0e194df3278aa4bb9e90437cf9a113, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 8cd084ec4df2a13418a9271cf02ec391, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -55747,7 +55791,7 @@ GameObject:
   m_Component:
   - component: {fileID: 2180230127854509763}
   m_Layer: 0
-  m_Name: Kitchen__Door_Root
+  m_Name: Kitchen_Door_Root
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0

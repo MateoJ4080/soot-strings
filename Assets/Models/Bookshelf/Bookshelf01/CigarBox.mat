@@ -120,7 +120,7 @@ Material:
     - diffuseTexture_texCoord: 0
     - emissiveExposureWeight: 0
     - emissiveTexture_texCoord: 0
-    - glossinessFactor: 0.4
+    - glossinessFactor: 0.2
     - normalTexture_scale: 1
     - normalTexture_texCoord: 0
     - occlusionTexture_strength: 1
